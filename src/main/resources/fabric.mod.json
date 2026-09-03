@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "plaincraft_wings_tacz_punchy_render_compat",
+  "version": "${version}",
+  "name": "PlainCraft Wings TACZ Punchy Render Compat",
+  "description": "Prevents duplicate first-person item layers between TACZ, Punchy, and Wings: AC.",
+  "authors": ["Plain Craft"],
+  "environment": "client",
+  "mixins": ["plaincraft-wings-tacz-punchy-render-compat.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "wings_ac": ">=0.1.0-alpha.6",
+    "punchy": "=2.7d",
+    "tacz": "*"
+  }
+}
